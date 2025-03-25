@@ -263,3 +263,9 @@ Azure AI Document Intelligence menawarkan beberapa model bawaan, dengan model ba
 ## Pelajari lebih lanjut
 * [Gambaran umum model Azure AI Document Intelligence](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept-model-overview)
 
+# Latihan - Menganalisis dokumen menggunakan Azure AI Document Intelligence
+
+Unit ini termasuk lab untuk diselesaikan.
+
+
+
