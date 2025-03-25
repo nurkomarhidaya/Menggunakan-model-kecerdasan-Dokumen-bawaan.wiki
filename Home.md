@@ -230,6 +230,36 @@ Sedangkan untuk faktur, struk sering kali menyertakan tabel barang, yang masing-
 
 > Di Azure AI Document Intelligence v3.0 dan yang lebih baru, model tanda terima mendukung pemrosesan tanda terima hotel satu halaman. Jika tanda terima diklasifikasikan sebagai tanda terima hotel, model mengekstrak bidang tambahan yang relevan seperti tanggal kedatangan dan keberangkatan.
 
+## Menggunakan model dokumen ID
 
+Model dokumen ID dilatih untuk menganalisis dua jenis dokumen identitas:
 
+* SIM Amerika Serikat.
+* Paspor internasional.
+
+Model dokumen ID dapat mengekstrak bidang termasuk:
+
+* Nama depan dan belakang.
+* Informasi pribadi seperti jenis kelamin, tanggal lahir, dan kewarganegaraan.
+* Negara dan wilayah tempat dokumen itu diterbitkan.
+* Nomor unik seperti nomor dokumen dan zona yang dapat dibaca mesin.
+* Dukungan, pembatasan, dan klasifikasi kendaraan.
+
+> Karena sebagian besar data yang diekstraksi oleh model dokumen ID bersifat pribadi, itu bersifat sensitif dan tercakup dalam undang-undang perlindungan data di sebagian besar yurisdiksi. Pastikan Anda memiliki izin dari individu tersebut untuk menyimpan data mereka dan mematuhi semua persyaratan hukum dalam cara Anda menangani informasi ini.
+
+## Menggunakan model kartu nama
+
+Kartu nama adalah cara populer untuk bertukar informasi kontak dengan cepat dan sering kali menyertakan branding, font yang tidak biasa, dan elemen desain grafis. Bidang yang dapat diekstrak oleh model kartu nama meliputi:
+
+* Nama depan dan belakang.
+* Alamat pos.
+* Alamat email dan situs web.
+* Berbagai nomor telepon
+
+## Menggunakan model bawaan lainnya
+
+Azure AI Document Intelligence menawarkan beberapa model bawaan, dengan model baru yang dirilis secara teratur. Sebelum melatih model kustom, ada baiknya memverifikasi apakah kasus penggunaan Anda dapat dianalisis secara akurat dengan salah satu model bawaan ini. Menggunakan model bawaan akan mendapat manfaat dari pengujian yang ketat, versi model yang diperbarui, dan pengurangan biaya dibandingkan dengan model kustom.
+
+## Pelajari lebih lanjut
+* [Gambaran umum model Azure AI Document Intelligence](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept-model-overview)
 
