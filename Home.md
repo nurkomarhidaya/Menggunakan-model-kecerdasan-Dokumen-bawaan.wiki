@@ -267,5 +267,29 @@ Azure AI Document Intelligence menawarkan beberapa model bawaan, dengan model ba
 
 Unit ini termasuk lab untuk diselesaikan.
 
+![image](https://github.com/user-attachments/assets/e3f15f7f-5f20-4f3a-9523-d49d3a278f18)
 
+## Ringkasan
+
+Ada banyak jenis dokumen yang umum untuk sebagian besar bisnis dan Azure AI Document Intelligence menyertakan model bawaan untuk menanganinya. Jika Anda memiliki kumpulan formulir yang ingin dianalisis, Anda dapat mengekstrak data dengan menggunakan model bawaan ini dan Anda tidak perlu melatih model Anda sendiri. Anda dapat memulai dan menjalankan dengan sangat cepat dengan mengirimkan foto dan pindaian ke model bawaan yang paling sesuai.
+
+Sekarang setelah Anda menyelesaikan modul ini, Anda dapat:
+
+* Identifikasi masalah bisnis yang dapat Anda selesaikan dengan menggunakan model bawaan di Azure AI Document Intelligence.
+* Analisis formulir dengan menggunakan model Dokumen Umum, Baca, dan Tata Letak.
+* Analisis formulir dengan menggunakan model bawaan keuangan, ID, dan pajak.
+
+Pelajari lebih lanjut
+
+* [Apa itu Azure AI Document Intelligence?](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/overview)
+* [Model Azure AI Document Intelligence](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/concept-model-overview)
+* [Dukungan bahasa untuk Azure AI Document Intelligence](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/language-support)
+* [Model baca Azure AI Document Intelligence](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/concept-read)
+* [Model dokumen umum Azure AI Document Intelligence](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/concept-general-document)
+* [Model tata letak Azure AI Document Intelligence](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/concept-layout)
+* [Model faktur Azure AI Document Intelligence](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/concept-invoice)
+* [Model tanda terima Azure AI Document Intelligence](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/concept-receipt)
+* [Model dokumen ID Azure AI Document Intelligence](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/concept-id-document)
+* [Model kartu nama Azure AI Document Intelligence](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/concept-business-card)
+* [Model Azure AI Document Intelligence W-2](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/concept-w2)
 
