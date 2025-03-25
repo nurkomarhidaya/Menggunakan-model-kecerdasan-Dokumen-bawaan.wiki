@@ -210,9 +210,25 @@ Model faktur di Azure AI Document Intelligence dapat menangani tantangan ini dan
 
 Faktur juga menampilkan baris, biasanya dalam tabel, yang masing-masing merupakan satu item yang dibeli. Untuk setiap baris, model faktur mengidentifikasi detail termasuk:
 
+* Deskripsi dan kode produk produk atau layanan yang ditagih.
+* Jumlah seperti harga satuan, jumlah item, pajak yang dikenakan, dan total baris.
 
+## Menggunakan model tanda terima
 
+Tanda terima memiliki bidang dan struktur yang mirip dengan faktur, tetapi mencatat jumlah yang dibayarkan, bukan jumlah yang dibebankan. Azure AI Document Intelligence menghadapi tantangan yang sama dengan pemindaian atau digitalisasi yang buruk tetapi dapat mengidentifikasi bidang dengan andal termasuk:
 
+* Detail pedagang seperti nama, nomor telepon, dan alamat.
+* Jumlah seperti total tanda terima, pajak, dan tip.
+* Tanggal dan waktu transaksi.
+
+Sedangkan untuk faktur, struk sering kali menyertakan tabel barang, yang masing-masing merupakan produk atau jasa yang dibeli. Untuk masing-masing garis ini, model mengenali:
+
+* Nama item.
+* Jumlah barang yang dibeli.
+* Harga satuan barang.
+* Harga total untuk jumlah itu.
+
+> Di Azure AI Document Intelligence v3.0 dan yang lebih baru, model tanda terima mendukung pemrosesan tanda terima hotel satu halaman. Jika tanda terima diklasifikasikan sebagai tanda terima hotel, model mengekstrak bidang tambahan yang relevan seperti tanggal kedatangan dan keberangkatan.
 
 
 
